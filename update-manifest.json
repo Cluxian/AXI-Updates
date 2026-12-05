@@ -1,0 +1,11 @@
+
+{
+  "channels": {
+    "stable": {
+      "version": "1.0.0",
+      "url": "https://example.com/AXILauncher.exe",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "notes": "Initial AXI release."
+    }
+  }
+}

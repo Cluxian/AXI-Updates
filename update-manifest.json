@@ -3,9 +3,9 @@
   "channels": {
     "stable": {
       "version": "1.0.0",
-      "url": "https://example.com/AXILauncher.exe",
-      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
-      "notes": "Initial AXI release."
+      "url": "https://github.com/Cluxian/AXI-Updates/releases/download/untagged-dcbdd686959f39b4bc40/AXILauncher.exe",
+      "sha256": "84521661e8d263e0ebd25b31b90ba812ac49aa1e5026d3abb6cf83b10d86bb90",
+      "notes": "Initial AXI Client release."
     }
   }
 }

@@ -1,11 +1,11 @@
-
 {
+  "schema_version": 1,
   "channels": {
     "stable": {
-      "version": "1.0.0",
-      "url": "https://github.com/Cluxian/AXI-Updates/releases/download/untagged-dcbdd686959f39b4bc40/AXILauncher.exe",
-      "sha256": "84521661e8d263e0ebd25b31b90ba812ac49aa1e5026d3abb6cf83b10d86bb90",
-      "notes": "Initial AXI Client release."
+      "version": "1.0.1",
+      "download_url": "https://github.com/Cluxian/AXI-Updates/releases/download/v1.0.1/AXILauncher.exe",
+      "sha256": "1D502456362DF82E29011A01C6BCD42E309526B63142747F727C43E994F9CC31",
+      "release_notes": "This release fixes installed-version tracking after updates. The updater records the installed version separately from config.json and rolls back the executable and version state if installation or restart fails. Existing Firebase authentication and licence handling are unchanged."
     }
   }
 }
